@@ -1,0 +1,580 @@
+*{
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+   background: linear-gradient(100deg,#0f2027, #203a43, #2c5364); 
+}
+
+img{
+    width: 320px; 
+}
+.container{
+   background: rgba(128,128,128, 0.1);
+   height: 100px; 
+}
+
+.container nav{
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    transition: 0.3s ease; 
+    height: 100%; 
+}
+
+.container nav .title{
+    padding: 10px 25px; 
+    font-size: 25px; 
+    color: #ffb742;
+}
+
+.container nav .title h1{
+    font-weight: 600; 
+}
+
+.container nav .section{
+    padding: 10px 25px;
+    font-size: 15px; 
+}
+
+.container nav .section a{
+    margin-right: 30px; 
+    text-decoration: none; 
+    color: grey;
+    transition: all 0.6s ease;  
+}
+
+.container nav .section a:hover{
+    color: #ffb742; 
+    text-decoration: underline; 
+}
+
+.container nav .login-section{
+   padding: 10px 25px; 
+}
+
+.container nav .login-section button{
+    border: none; 
+    font-size: 13px;
+    padding: 5px 10px;
+    margin-right: 15px;  
+    border-radius: 30px; 
+    cursor: pointer; 
+    transition: all 0.3s ease; 
+    background: grey;
+}
+
+.container nav .login-section button:hover{
+    background-color: #fff; 
+    color: #000; 
+}
+
+.container nav .login-section button:active{
+    background-color: #ffb742; 
+}
+
+.container nav .login-section .login{
+    color: #fff; 
+    background: #000;
+}
+
+.main-container{
+    display: flex; 
+    flex-direction: column; 
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px; 
+    margin-top: 100px;  
+    transition: 0.8s ease-out; 
+    opacity: 1;  
+}
+
+.main-container h2{
+    font-size: 50px; 
+    padding: 10px 25px;  
+    color: #fff; 
+}
+
+.main-container .sub-text{
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-container .sub-text p{
+    font-size: 20px; 
+    color: grey;
+}
+
+.main-container .design-link-btn{
+    padding: 10px 25px; 
+}
+
+.main-container .design-link-btn a{
+    color: #fff; 
+    display: flex; 
+    justify-content: space-around;
+    align-items: center; 
+    gap: 15px; 
+    background-color:  #BA55D3;
+    padding: 10px 25px; 
+    border-radius: 30px; 
+    text-decoration: none; 
+    transition: background-color 0.3s ease, color 0.3s ease, opacity 0.3s ease; 
+}
+
+.main-container .design-link-btn a:hover{
+    background-color: rgb(91, 6, 91); 
+    color: lightgrey; 
+}
+
+.main-container .design-link-btn a:active{
+    opacity: 0.6; 
+}
+
+.main-container .design-link-btn .icon{
+    font-size: 30px; 
+    transition: transform 0.3s ease; 
+    text-align: center; 
+}
+
+.main-container .design-link-btn .icon:hover{
+    transform: rotateY(180deg);
+}
+
+.main-container .design-link-btn h3{
+    font-size: 20px; 
+}
+
+.main-container .bottom-text{
+    padding: 15px 30px; 
+}
+
+.main-container .bottom-text p{
+    color: grey; 
+    font-size: 17px; 
+}
+
+.explanation{
+    margin-top: 200px; 
+    padding: 20px 30px; 
+}
+
+.explanation h2{
+    color: #fff; 
+    font-size: 35px; 
+}
+
+.explanation h2.active{ /*화면에 들어왔을때*/
+    transform: translateX(0); 
+    opacity: 1; 
+}
+
+.explanation h2.fade-out{
+    transform: translateX(100%);
+    opacity: 0; 
+}
+
+.explanation .sections{
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr);  
+    gap: 30px; 
+    margin-top: 70px; 
+}
+
+.explanation .section{
+    padding: 40px; 
+    display: flex; 
+    flex-direction: column;
+}
+
+.explanation .section .icon{
+    font-size: 40px;
+    padding: 20px; 
+    width: 80px; 
+    height: 80px; 
+    background-color: #CBA0DC; 
+    border-radius: 20px; 
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+}
+
+.explanation .section .contents{
+    margin-top: 25px;
+    display: flex; 
+    flex-direction: column; 
+}
+
+.explanation .section .contents h3{
+    font-size: 25px; 
+    color: #fff; 
+    margin-bottom: 20px; 
+}
+
+.explanation .section .contents p{
+    padding: 25px 0;
+    color: grey;  
+}
+
+.mid-container{
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    gap: 50px; 
+}
+
+.mid-container .inspiration{
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    padding: 25px;
+    margin-top: 50px; 
+}
+
+.mid-container .inspiration h2{
+    font-size: 35px; 
+    color: #fff; 
+}
+
+.mid-container .inspiration p{
+    padding: 40px; 
+    font-size: 20px; 
+    color: lightgrey; 
+}
+
+.mid-container .images{
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px; 
+}
+
+.mid-container .design-btn{
+    padding: 15px 35px; 
+    background: #CBA0DC;
+    border-radius: 30px; 
+    transition: background-color 0.3s ease; 
+}
+
+.mid-container .design-btn:hover{
+    background-color: #BA55D3;
+}
+
+.mid-container .design-btn a{
+    text-decoration: none; 
+    color: #fff;
+    font-size: 15px; 
+}
+
+.newsletter{
+    margin: 120px; 
+    padding: 50px; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center;
+}
+
+.newsletter .title-news{
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    padding: 40px; 
+}
+
+.newsletter .title-news h2{
+    font-weight: 600; 
+    font-size: 35px;
+    color: #fff; 
+    padding: 15px 30px;  
+}
+
+.newsletter .title-news p{
+    margin-top: 1.2rem; 
+    color: grey; 
+    font-size: 20px;
+}
+
+.newsletter .email-signup{
+    padding: 50px; 
+}
+
+.newsletter .email-signup form{
+    display: flex; 
+    flex-direction: column; 
+    gap: 30px; 
+    width: 592px; 
+    height: 118px; 
+}
+
+.newsletter .email-signup form .input-email{
+    display: flex; 
+    justify-content: space-between;
+    width: 100%; 
+}
+
+.newsletter .email-signup form .input-email input{
+    border: none;
+    width: 450px; 
+    padding: 10px; 
+    background-color: #CBA0DC;
+    border-radius: 35px; 
+    caret-color: #fff;    /* 커서 색을 바꿔준다. */
+    transition: box-shadow 0.3s ease; 
+}
+
+.newsletter .email-signup form .input-email input:hover{
+    box-shadow: 0 10px 15px rgba(0,0,0,0.4); 
+}
+
+.newsletter .email-signup form .input-email input:focus{ /* input테그에서 선택하면 파란색으로 outline이 나오는데 이걸 focus로 바꿀 수 있다. */
+    outline: none; 
+}
+
+.newsletter .email-signup form .input-email input::placeholder{ /* input 테그의 placeholder를 조정하는 방식*/
+    color: lightgrey; 
+    text-align: left;
+    font-size: 15px; 
+    font-weight: 200; 
+}
+
+.newsletter .email-signup  .input-email button{
+    width: 100px;
+    border: none;
+    background: #fff; 
+    color: #8b589f; 
+    border-radius: 30px; 
+    font-size: 15px; 
+    transition: all 0.3s ease; 
+    cursor: pointer; 
+}
+
+.newsletter .email-signup  .input-email button:hover{
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4); 
+}
+
+.newsletter .email-signup .confirmation{
+    padding: 15px; 
+}
+
+.newsletter .email-signup .confirmation label{
+    font-size: 15px; 
+    display: flex; 
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 15px; 
+}
+
+/* 기본 체크박스 숨기기*/
+.newsletter .email-signup .confirmation label input{
+    width: 20px; 
+    height: 20px; 
+    border: 2px solid #aaa; 
+    border-radius: 4px; 
+    background-color: #fff; 
+    cursor: pointer; 
+    appearance: none; /* 기본 체크박스 스타일을 제거한다. */
+    transition: all 0.3s ease; 
+}
+
+/* 체크된 상태 */
+.newsletter .email-signup .confirmation label input:checked{ /* :checked -> input 테그가 선택되었을 때 어떻게 해야하는지 지시하는 기능을 한다. */
+    background-color: #4caf50; 
+    border-color: #4caf50
+}
+
+.newsletter .email-signup .confirmation label input:checked::before{ /* ::before -> 선택한 요소의 앞부분에 컨텐츠를 삽입할 때 사용한다. content를 무조건 사용해줘야 한다. */
+    content: "✔"; 
+    font-size: 12px; 
+    color: #fff; 
+    display: block; 
+    text-align: center; 
+}
+
+.newsletter .email-signup .confirmation label p{
+    color: #aaa; 
+    font-size: 15px; 
+}
+
+
+.bottom-container{ 
+    padding: 45px; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    gap: 30px; 
+}
+
+.bottom-container .relative-up{
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 25px 30px;  
+    width: 100%; 
+}
+
+.bottom-container .relative-up .title-bottom{
+    padding: 10px 15px; 
+}
+
+.bottom-container .relative-up .title-bottom h3{
+    color: #fff; 
+    font-size: 30px; 
+}
+
+.bottom-container .relative-up .links{
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 15px 45px; 
+    width: 45%; 
+}
+
+.bottom-container .relative-up .links a{
+    color: lightgrey; 
+    text-decoration: none; 
+    transition: color 0.3s ease; 
+}
+
+.bottom-container .relative-up .links a:hover{
+    color: grey;
+}
+
+.bottom-container .relative-bottom{
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 15px;  
+}
+
+.bottom-container .relative-bottom p{
+    color: lightgrey; 
+}
+
+.bottom-container .relative-bottom a{
+    color: #CBA0DC; 
+}
+
+.bottom-container .relative-bottom .service{
+    text-decoration: none; 
+    color: grey; 
+}
+
+.fixed{
+    width: 80px; 
+    height: 80px; 
+    position: fixed; 
+    bottom: 20px; 
+    right: 20px; 
+    z-index: 9999; /*다른 요소 위에 떠 있게 보이려고 */
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    background: #ccc;
+    border-radius: 80px; 
+    cursor: pointer; 
+    transition: 0.3s ease; 
+}
+
+.fixed:hover{
+    background-color: #ffb742;
+}
+
+.fixed:active{
+    background-color: #fff; 
+    border: 1px solid #000; 
+}
+
+.reveal .contents{
+    transform: translateX(-100%); 
+    opacity: 0; 
+    transition: transform 0.7s ease, opacity 0.7s ease; 
+}
+
+.reveal .contents.active{
+    transform: translateX(0); 
+    opacity: 1; 
+}
+
+.reveal .contents.exit-right{
+    transform: translateX(100%); 
+    opacity: 0; 
+}
+
+@media (max-width: 1000px) {
+
+    img{
+        width: 320px; 
+    }
+    nav{
+        display: flex; 
+        justify-content: space-between;
+        align-items: center; 
+    }
+
+    .login-section{
+        display: flex; 
+        justify-content: space-between;
+        align-items: center; 
+        padding: 5px 10px; 
+    }
+
+    .section{
+        display: flex; 
+        justify-content: space-between;
+        align-items: center; 
+    }
+
+    .main-container{
+        display: flex; 
+        flex-direction: column;
+        align-items: center; 
+        padding: 5px; 
+        text-align: center; 
+    }
+
+    .mid-container .images{
+        display: grid; 
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .relative-up{
+        display: flex; 
+        justify-content: space-between;
+        align-items: center; 
+        width: 100%; 
+        padding: 0; 
+    }
+
+    .relative-up .links{
+       font-size: 10px; 
+       display: flex;
+       align-items: center; 
+       gap: 15px; 
+    }
+
+    .relative-bottom p{
+        font-size: 10px; 
+    }
+
+    .title-news p{
+        font-size: 15px; 
+        text-align: center; 
+    }
+
+    
+}
+
+
+/*
+배운점
+
+1. 배경색을 다크모드 라이트모드로 바꿀때 기존에 있던 글자 색이나 이런것들이 가려지거나 할수 있다. 
+이 경우에는 일일이 요소들을 다 찾아서 글자색을 바꿔야하나? -> 아니! 
+
+-> 이런경우 CSS 변수 + 다크/라이트 클래스로 한번에 처리하면 된다. 예를 들어서 글자색, 배경색, 카드색 등을 전부 CSS변수로 지정해두면 
+라이트/다크 모두 바꿀때 변수만 바꾸면 모든 요소가 자동으로 스타일 변경된다. 
+
+*/
