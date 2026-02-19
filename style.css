@@ -1,0 +1,386 @@
+*{
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body{
+    font-size: 10px; 
+    height: 100vh; 
+    display: flex; 
+    align-items: center;
+    justify-content: center; 
+    background-color: #ccc;
+}
+
+.container{
+    min-width: 75%; 
+    min-height: 80vh; 
+    position: relative; 
+    display: flex; 
+    align-items: center;
+    box-shadow: 5px 3px 5px rgba(0,0,0,0.4);
+    background-color: #fff;
+    border-radius: 25px;  
+}
+
+.container .left{
+    position: absolute;
+    top: 0; 
+    left: 0;  
+    width: 35%; 
+    height: 100%; 
+    background-image: url("assets/snow-4066640_1280.jpg");
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    overflow: hidden; 
+    border-radius: 25px 0 0 25px; 
+    display: flex; 
+    justify-content: space-between; 
+    flex-direction: column; 
+}
+
+.left .title{
+    margin: 15px; 
+    font-size: 1.5rem; 
+    color: #fff;
+    display: flex; 
+    align-items: center;
+    gap: 15px;  
+}
+
+/* GPT가 만들어줌 */
+/* ------------------------------------------------------ */
+.logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6c63ff, #8f87ff);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 내부 원 (nucleus 느낌) */
+.logo::before {
+  content: "";
+  width: 18px;
+  height: 18px;
+  background-color: white;
+  border-radius: 50%;
+}
+
+/* 궤도 느낌의 링 */
+.logo::after {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+}
+/* ------------------------------------------------------------ */
+
+.left .info{
+    margin: 15px; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px; 
+}
+
+.left .info .main{
+    width: 80%; 
+}
+
+.left .info h2{
+    font-size: 1.8rem; 
+    text-align: left; 
+    color: #fff; 
+}
+
+.left .info .sub{
+    display: flex; 
+    flex-direction: column; 
+    gap: 10px; 
+}
+
+.left .sub #name{
+    font-size: 1.2rem; 
+    color: #1f2937;  
+}
+
+.left .sub #job{
+    font-size: 1rem; 
+    color: #ccc; 
+}
+
+.container .right{
+    position: absolute; 
+    border-radius: 0 25px 25px 0; 
+    height: 100%; 
+    width: 65%; 
+    margin-left: 35%; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center;  
+}
+
+.right-container{
+    display: flex; 
+    flex-direction: column; 
+    align-items: center;
+    gap: 15px; 
+}
+
+.right-container .right-title{
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    gap: 10px; 
+}
+
+.right-container .right-title h2{
+    font-size: 2rem;
+    font-family:Arial, Helvetica, sans-serif; 
+}
+
+.right-container .right-title p{
+    font-size: 0.8rem; 
+    color: #ccc; 
+    padding: 10px 15px; 
+}
+
+.right-container .login-page{
+    display: flex; 
+    flex-direction: column;
+    align-items: center; 
+    gap: 15px;
+}
+
+.login-page form{
+    display: flex; 
+    flex-direction: column; 
+    align-items: flex-start; 
+    gap: 8px; 
+    margin-top: 20px;  
+}
+
+.login-page form input{
+    padding: 15px 10px; 
+    width: min(350px, 90vw); 
+    border-radius: 15px; 
+    text-decoration: none; 
+    border: 0.5px solid #ccc; 
+    box-shadow: 0 8px 5px rgba(0,0,0,0.1); 
+    transition: border 0.3s ease, box-shadow 0.3s ease-in; 
+}
+
+
+.login-page form input:focus{
+    outline: none; 
+    border: 0.3px solid #6c63ff; 
+    box-shadow: 5px 3px 5px #8f87ff; 
+}
+
+.login-page .forgot{
+    margin-top: 10px;  
+    padding: 10px;
+}
+
+.login-page .forgot a{
+    text-decoration: none; 
+    font-size: 0.8rem; 
+    transition: text-decoration 0.3s ease; 
+}
+
+.login-page .forgot a:hover{
+    text-decoration: underline; 
+}
+
+.login-page .remember{
+    display: flex; 
+    justify-content: space-between;
+    align-items: center; 
+    gap: 25px;
+    width: 300px;  
+}
+
+.login-page .remember p{
+    font-size: 0.8rem; 
+    color: #ccc; 
+}
+
+.toggle-switch{
+    width: 50px; 
+    height: 30px; 
+    background-color: #ccc; 
+    border-radius: 50px; 
+    position: relative; 
+    outline: 1px solid #ccc;
+    cursor: pointer;  
+    transition: background-color 0.3s ease-in; 
+}
+
+.toggle-switch .circle{
+    width: 30px; 
+    height: 30px; 
+    background-color: #fff;
+    border-radius: 50%; 
+    transition: transform 0.3s ease-in; 
+}
+
+.toggle-switch.active{
+    background-color: #6c63ff; 
+}
+
+.toggle-switch .circle.active{
+    transform: translateX(70%); 
+}
+
+.login-btn{
+    width: 300px; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    padding: 10px 15px; 
+}
+
+.login-btn button{
+    width: inherit; 
+    padding: 10px 15px;
+    border: none; 
+    border-radius: 25px; 
+    color: #fff; 
+    background-color: #6c63ff;;
+    cursor: pointer; 
+    transition: background-color 0.3s ease-in;     
+}
+
+.login-btn button:active{
+    background-color: #8f87ff;
+}
+
+.distribute{
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    gap: 3px; 
+    width: 300px; 
+}
+
+.distribute .line{
+    width: 45%;
+    height: 1.5px;
+    border-radius: 25px;   
+    background-color: #e4e2e2;
+}
+
+.distribute p{
+    text-transform: uppercase;
+    color: gray;
+    font-weight: bold; 
+}
+
+
+.google{
+    text-decoration: none; 
+    color: #fff; 
+    position: relative; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;   
+    width: 285px; 
+    padding: 10px 15px; 
+    background-color: #ccc;
+    border-radius: 25px;
+    cursor: pointer; 
+    transition: background-color 0.3s ease-in;  
+}
+
+.google:hover{
+    background-color: gray; 
+}
+
+.google:active{
+    background-color: #ccc; 
+}
+
+.google .google-logo{
+    position: absolute;
+    top: 15%; 
+    left: 8px; 
+    font-size: 1.5rem;
+    height: 100%; 
+}
+
+.google p{
+    font-size: 0.7rem; 
+    color: #000; 
+    font-weight: bold; 
+}
+
+.bottom{
+    display: flex; 
+    justify-content: space-around;
+    align-items: center;  
+    gap: 8px; 
+}
+
+.bottom p{
+    color: #ccc; 
+    font-size: 0.7rem; 
+}
+
+.bottom a{
+    font-size: 0.7rem;
+    text-decoration: none; 
+    transition: text-decoration 0.3s ease; 
+}
+
+.bottom a:hover{
+    text-decoration: underline; 
+}
+
+@media (max-width: 1024px){
+
+    .container{
+        min-width: 95%; 
+        border-radius: 15px; 
+    }
+
+    .container .left{
+        display: none;
+    }
+
+    .container .right{
+        margin-left: 0;
+        width: 100%;  
+    }
+}
+
+
+
+/*
+배운점 
+
+1. background-size: cover -> 백그라운드 이미지를 정해진 구간에 덮는다. 
+2. background-repeat: no-repeat -> 백그라운드 이미지가 반복되어 보이지 않게 만든다. 
+
+3. 미디어 쿼리 사용시에는 우선순위 기준때문에 기존의 선택자를 그대로 사용하는 것이 좋다. 그렇지 않으면 
+우선순위 때문에 미디어 쿼리가 적용 안되는 것처럼 보일 수가 있다. 
+
+제일 안전한 방법 -> 기존 선택자 그대로 복사
+
+4. min(a,b) -> a,b중에 더 작은 값을 가져오라는 css함수이다. 이 경우에는 width값을 350px과 90vw 즉 화면 너비의 90% 중에서 더 작은 값을 가져오게끔 
+이렇게 하면 부모가 flex 든 absolute 든 상관없이 무조건 화면 기준으로 안전하다. -> 모바일도 고려 
+
+즉 이 의미는 모바일에서는 화면에 맞게 줄고, 데스크탑에선 보기 좋은 고정 폭을 유지하라 라는 의미이다. 
+
+5. (추가) width: clamp(280px, 90vw, 350px); -> 최소 280px, 기본은 90vw, 최대 350px 이라는 뜻 (언제 쓸지 몰라서 적어 놓음) 
+
+
+
+*/
+
+
+
